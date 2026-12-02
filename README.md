@@ -24,7 +24,7 @@ This undergraduate thesis investigates computationally efficient trajectory trac
 
 ## Simulation demonstrations
 
-The existing [simulation video](Sim3.mp4) and [thesis presentation](Thesis.pptx) provide an overview of the undergraduate work. Two additional demonstrations of sinusoidal and square-wave tracking are intended for inclusion after the media files are uploaded.
+The existing [simulation video](Sim3.mp4) and [thesis presentation](Thesis.pptx) provide an overview of the undergraduate work.
 
 | Scenario | Purpose |
 | --- | --- |
