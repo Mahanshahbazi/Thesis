@@ -24,12 +24,17 @@ This undergraduate thesis investigates computationally efficient trajectory trac
 
 ## Simulation demonstrations
 
-The existing [simulation video](Sim3.mp4) and [thesis presentation](Thesis.pptx) provide an overview of the undergraduate work.
+The following MATLAB simulation recordings illustrate the response of the three-degree-of-freedom benchmark under two reference scenarios.
 
-| Scenario | Purpose |
-| --- | --- |
-| Sinusoidal reference | Illustrate tracking of a smoothly varying reference. |
-| Square-wave reference | Illustrate response to abrupt changes in the reference. |
+| Scenario | Purpose | Recording |
+| --- | --- | --- |
+| Sinusoidal reference | Tracking of a smoothly varying reference. | [Watch simulation](simulations/Sinusoidal-Trajectory.mp4) |
+| Square-wave reference | Response to abrupt changes in the reference. | [Watch simulation](simulations/Square-Wave-Trajectory.mp4) |
+
+## Thesis documents
+
+- [Full undergraduate thesis (PDF, Persian)](documentation/Undergraduate-Thesis.pdf)
+- [Thesis presentation (PowerPoint)](documentation/Thesis-Presentation.pptx)
 
 ## Research scope and availability
 
